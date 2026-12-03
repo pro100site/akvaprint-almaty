@@ -72,7 +72,7 @@ h1 em{font-style:italic;color:var(--wine)}
 .flap figcaption{display:flex;justify-content:space-between;gap:4px;padding:6px 7px;font-family:"Azeret Mono",monospace;font-size:.52rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);border-top:1px solid var(--line)}
 .flap figcaption b{color:var(--ink);font-weight:500}
 @media(min-width:760px){.flap figcaption{font-size:.6rem;padding:9px 11px}.flap .tex{height:124px}}
-@media(min-width:980px){.hero{padding-top:40px}.hero-grid{grid-template-columns:1.04fr .96fr;align-items:stretch;gap:46px}.flaps{grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:12px;height:100%;min-height:440px;padding:0 9px 0 6px}.flap .tex{height:auto;flex:1}.flap:nth-child(1){grid-row:span 2;transform:rotate(-2deg)}.flap:nth-child(2){transform:rotate(1.4deg);margin-top:0}.flap:nth-child(3){transform:rotate(2.6deg);margin-top:0}}
+@media(min-width:980px){.hero{padding-top:40px}.hero-grid{grid-template-columns:1.04fr .96fr;align-items:stretch;gap:46px}.flaps{grid-template-columns:1fr 1fr;grid-template-rows:repeat(2,212px);gap:12px;align-self:start;align-items:stretch;padding:0 9px 0 6px}.flap .tex{height:auto;flex:1}.flap:nth-child(1){grid-row:span 2;transform:rotate(-2deg)}.flap:nth-child(2){transform:rotate(1.4deg);margin-top:0}.flap:nth-child(3){transform:rotate(2.6deg);margin-top:0}}
 
 /* textures */
 .tex{background-color:#242B2E}
@@ -90,9 +90,9 @@ h1 em{font-style:italic;color:var(--wine)}
 .rib{border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
 .rib:nth-child(3n){border-right:0}
 .rib:nth-child(n+4){border-bottom:0}
-.rib .tex{height:56px}
-.rib span{display:block;padding:6px 8px;font-family:"Azeret Mono",monospace;font-size:.52rem;letter-spacing:.09em;text-transform:uppercase;color:var(--mute);background:#EFECE3}
-@media(min-width:760px){.ribbon-in{grid-template-columns:repeat(6,1fr)}.rib:nth-child(3n){border-right:1px solid var(--line)}.rib:nth-child(n+4){border-bottom:0}.rib:last-child{border-right:0}.rib .tex{height:74px}.rib span{font-size:.56rem}}
+.rib .tex{display:block;height:56px}
+.rib span:not(.tex){display:block;padding:6px 8px;font-family:"Azeret Mono",monospace;font-size:.52rem;letter-spacing:.09em;text-transform:uppercase;color:var(--mute);background:#EFECE3}
+@media(min-width:760px){.ribbon-in{grid-template-columns:repeat(6,1fr)}.rib:nth-child(3n){border-right:1px solid var(--line)}.rib:nth-child(n+4){border-bottom:0}.rib:last-child{border-right:0}.rib .tex{display:block;height:74px}.rib span:not(.tex){font-size:.56rem}}
 /* sections */
 .sec{padding:46px 0 0}
 .sec-hd{display:grid;gap:9px;margin-bottom:20px}
